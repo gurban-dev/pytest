@@ -1,0 +1,2 @@
+Typically, files should be placed inside of a directory
+called "tests".
